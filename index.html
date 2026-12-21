@@ -9,103 +9,128 @@
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-<div class="wrap">
+<main class="page">
 
   <header class="hero">
-    <p class="eyebrow">Cairo, Egypt · open to remote</p>
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Cairo, Egypt · open to remote</p>
     <h1>Mohamed Khalifa</h1>
-    <p class="lede">MIS student building mobile apps with Flutter and Dart, with six months of AI data annotation behind me, including LiDAR point-cloud work for autonomous-driving data.</p>
-    <nav class="links" aria-label="Contact">
-      <a href="mailto:mohamedkhalifa8589@gmail.com">Email</a>
+    <p class="statement">Flutter and Dart developer, final-year Management Information Systems student at Modern Academy, graduating 2027.</p>
+    <p class="meta">
+      <a href="mailto:mohamedkhalifa8589@gmail.com">mohamedkhalifa8589@gmail.com</a>
+      <span class="sep" aria-hidden="true">·</span>
       <a href="https://github.com/mohamedgamal12600">GitHub</a>
+      <span class="sep" aria-hidden="true">·</span>
       <a href="https://www.linkedin.com/in/mohamed-khalifa-38a638267">LinkedIn</a>
-    </nav>
+    </p>
   </header>
 
-  <main>
-
-    <section id="about">
-      <h2>About</h2>
-      <p>I'm studying Management Information Systems at Modern Academy in Maadi, Cairo (2023–2027), and most of what I build is mobile: Flutter apps with multi-screen flows, state management, animations and custom themes.</p>
+  <section aria-labelledby="about">
+    <h2 id="about">About</h2>
+    <div class="body">
+      <p>I build mobile apps with Flutter and Dart: multi-screen flows, state management, animations and custom themes. I'm studying Management Information Systems at Modern Academy in Maadi (2023–2027).</p>
       <p>Before that I spent six months as a data annotation specialist, labelling images, video and audio for live AI training pipelines, and drawing 3D bounding boxes in LiDAR point clouds for autonomous-driving datasets. I pick up new technical concepts quickly and I'm comfortable working independently.</p>
       <p>I'm looking for a junior Flutter or mobile developer role, or an internship. Available full-time, part-time or as a contractor, in Cairo or fully remote.</p>
-    </section>
+    </div>
+  </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
+  <section aria-labelledby="work">
+    <h2 id="work">Selected work</h2>
+    <div class="cards">
 
       <article class="card">
-        <div class="card-head">
-          <h3>TechZone</h3>
-          <p class="meta">Flutter · Material 3 · offline-first</p>
+        <div class="card-top">
+          <h3><a href="https://github.com/mohamedgamal12600/tech-zone">TechZone</a></h3>
+          <a class="repo" href="https://github.com/mohamedgamal12600/tech-zone">Repository<span aria-hidden="true"> ↗</span></a>
         </div>
-        <p>An electronics storefront app that runs entirely on the device: accounts, orders, favourites and settings are stored locally, so there is no backend to configure. 35 products across 6 categories, instant search, a two-device comparison screen, cart and checkout, order history, and a custom light and dark theme.</p>
-        <p class="card-links"><a href="https://github.com/mohamedgamal12600/tech-zone">View the repository</a></p>
+        <p class="role">Flutter electronics storefront · offline-first</p>
+        <p>A storefront app that runs entirely on the device: accounts, orders, favourites and settings are stored locally, so there is no backend to configure. 35 products across 6 categories, instant search, a two-device comparison screen, cart and checkout, order history, and a custom light and dark theme.</p>
+        <ul class="chips"><li>Flutter</li><li>Dart</li><li>Material 3</li><li>Local storage</li></ul>
       </article>
 
       <article class="card">
-        <div class="card-head">
-          <h3>TechZone Web</h3>
-          <p class="meta">HTML · CSS · JavaScript</p>
+        <div class="card-top">
+          <h3><a href="https://github.com/mohamedgamal12600/tech-zone-web">TechZone Web</a></h3>
+          <a class="repo" href="https://github.com/mohamedgamal12600/tech-zone-web">Repository<span aria-hidden="true"> ↗</span></a>
         </div>
+        <p class="role">Web storefront · no build step</p>
         <p>The same store idea as a plain web app. Hash routing, a product listing, saved items and a cart drawer, written without frameworks or a build step.</p>
-        <p class="card-links"><a href="https://github.com/mohamedgamal12600/tech-zone-web">View the repository</a></p>
+        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
       </article>
 
       <article class="card">
-        <div class="card-head">
+        <div class="card-top">
           <h3>Internship apps</h3>
-          <p class="meta">Flutter · CodeAlpha, May–June 2026</p>
+          <p class="repo muted">CodeAlpha, May–June 2026</p>
         </div>
-        <p>Three apps built and shipped during my Flutter internship: <strong>FitTracker</strong>, a 7-screen fitness app with workout logging, nutrition, a step counter and an achievements dashboard; <strong>StudyFlip</strong>, a flashcard app with deck management and an animated card flip; and <strong>Quotify</strong>, a quotes app built on the Anthropic Claude API. The source for these isn't public yet.</p>
+        <p class="role">Three Flutter apps, built and shipped in one sprint</p>
+        <p><strong>FitTracker</strong>, a 7-screen fitness app with workout logging, nutrition, a step counter and an achievements dashboard. <strong>StudyFlip</strong>, a flashcard app with deck management and an animated card flip. <strong>Quotify</strong>, a quotes app built on the Anthropic Claude API. The source for these isn't public yet.</p>
+        <ul class="chips"><li>Flutter</li><li>Dart</li><li>Claude API</li></ul>
       </article>
-    </section>
 
-    <section id="experience">
-      <h2>Experience</h2>
-      <ul class="timeline">
-        <li>
+    </div>
+  </section>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+    <ol class="roles">
+      <li>
+        <p class="when">2024 · 6 months</p>
+        <div class="what">
           <h3>Data Labeling and Annotation Specialist</h3>
-          <p class="meta">Micro Engineering Egypt (MEEG) · 2024 · 6 months</p>
+          <p class="org">Micro Engineering Egypt (MEEG)</p>
           <p>Labelled images, video and audio for live AI training pipelines. On autonomous-driving data I drew 3D bounding boxes around vehicles, animals and objects in LiDAR point clouds, then ran QA on both the camera image and the LiDAR output.</p>
-        </li>
-        <li>
+        </div>
+      </li>
+      <li>
+        <p class="when">May–June 2026</p>
+        <div class="what">
           <h3>Flutter Developer Intern</h3>
-          <p class="meta">CodeAlpha · remote · May–June 2026</p>
+          <p class="org">CodeAlpha · remote</p>
           <p>Built and shipped FitTracker, StudyFlip and Quotify, three complete Flutter apps, within a single internship sprint.</p>
-        </li>
-        <li>
+        </div>
+      </li>
+      <li>
+        <p class="when">Summer 2026</p>
+        <div class="what">
           <h3>Summer Intern</h3>
-          <p class="meta">CIB (Commercial International Bank) · summer 2026</p>
+          <p class="org">CIB (Commercial International Bank)</p>
           <p>Selected for CIB's Summer Internship Program, a banking, finance and professional-development track delivered with partners including the CFA Institute, IFC and ACCA.</p>
-        </li>
-      </ul>
-    </section>
+        </div>
+      </li>
+    </ol>
+  </section>
 
-    <section id="education">
-      <h2>Education and certifications</h2>
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <div class="body">
       <p><strong>Bachelor's in Management Information Systems</strong><br />Modern Academy, Maadi, Cairo · 2023–2027</p>
-      <ul class="certs">
-        <li>Microsoft Azure AI Fundamentals, 2024</li>
-        <li>ALX AI Career Essentials</li>
-        <li>McKinsey Forward, June 2026</li>
-        <li>ITI Flutter Development</li>
-        <li>Data Analysis with Python</li>
-      </ul>
-    </section>
+    </div>
+  </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email is the easiest way to reach me: <a href="mailto:mohamedkhalifa8589@gmail.com">mohamedkhalifa8589@gmail.com</a></p>
-      <p>Arabic (native) · English (advanced)</p>
-    </section>
+  <section aria-labelledby="certifications">
+    <h2 id="certifications">Certifications</h2>
+    <ul class="certs">
+      <li><span>Microsoft Azure AI Fundamentals</span><span class="yr">2024</span></li>
+      <li><span>McKinsey Forward Program</span><span class="yr">June 2026</span></li>
+      <li><span>ALX AI Career Essentials</span></li>
+      <li><span>Flutter Development — ITI</span></li>
+      <li><span>Data Analysis with Python</span></li>
+      <li><span>English Language Course — 4Level1</span></li>
+    </ul>
+  </section>
 
-  </main>
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <div class="body">
+      <p class="mail"><a href="mailto:mohamedkhalifa8589@gmail.com">mohamedkhalifa8589@gmail.com</a></p>
+      <p class="muted">Arabic (native) · English (advanced)</p>
+    </div>
+  </section>
 
   <footer>
     <p>Mohamed Khalifa · <a href="https://github.com/mohamedgamal12600">github.com/mohamedgamal12600</a></p>
   </footer>
 
-</div>
+</main>
 </body>
 </html>
